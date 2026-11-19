@@ -96,7 +96,7 @@ export const projetos: Projeto[] = [
     texto:
       'Site comercial da operadora, para empresas e pessoas: carrossel de produtos, demonstração do Line Gestão que o visitante usa de verdade (busca, filtros, bloqueio, linha nova) com dados de exemplo, passo a passo do eSIM e QR codes que abrem o WhatsApp oficial. Feito sem framework e testado ponta a ponta no navegador.',
     stack: ['HTML', 'CSS', 'JavaScript', 'Playwright', 'Vercel'],
-    link: 'https://linemovel.vercel.app',
+    link: 'https://linemovel.com.br/',
   },
   {
     nome: 'Pentest Vault',
