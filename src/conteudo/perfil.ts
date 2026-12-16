@@ -99,6 +99,13 @@ export const projetos: Projeto[] = [
     link: 'https://linemovel.com.br/',
   },
   {
+    nome: 'Minhas Finanças',
+    status: 'Uso pessoal',
+    texto:
+      'Meu sistema financeiro pessoal: busca contas e cartões pelo Open Finance, separa os gastos por categoria, prevê o saldo e controla orçamento e metas. Um robô no Telegram me manda cada gasto novo para eu conferir a categoria com um toque e, no dia 1º, o relatório do mês.',
+    stack: ['Node.js', 'TypeScript', 'React', 'Cloudflare Workers', 'SQLite', 'Pluggy', 'Telegram'],
+  },
+  {
     nome: 'Pentest Vault',
     status: 'No ar',
     texto:
